@@ -2,9 +2,12 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:5A1010,100:B22222&height=220&section=header&text=ZARYAB%20HUSSAIN&fontSize=52&fontColor=E7C27D&fontAlignY=36&desc=SEO%20Specialist%20%E2%80%A2%20Full-Stack%20Developer&descSize=18&descAlignY=56&animation=fadeIn" alt="Zaryab Hussain, SEO Specialist and Full-Stack Developer" />
+<img width="100%" src="./banner.svg" alt="Zaryab Hussain, SEO Specialist and Full-Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E7C27D&center=true&vCenter=true&width=600&lines=I+build+fast+websites+that+rank.;Flutter+%7C+Laravel+%7C+MEAN+Stack;Technical+SEO+%2B+Core+Web+Vitals;Currently+exploring+Rust+and+TypeScript." alt="I build fast websites that rank. Flutter, Laravel, MEAN stack, Technical SEO." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E7C27D&center=true&vCenter=true&width=600&lines=I+build+fast+websites+that+rank.;Flutter+%7C+Laravel+%7C+MEAN+Stack;Technical+SEO+%2B+Core+Web+Vitals;Currently+exploring+Rust+and+TypeScript." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=8B1E1E&center=true&vCenter=true&width=600&lines=I+build+fast+websites+that+rank.;Flutter+%7C+Laravel+%7C+MEAN+Stack;Technical+SEO+%2B+Core+Web+Vitals;Currently+exploring+Rust+and+TypeScript." alt="I build fast websites that rank. Flutter, Laravel, MEAN stack, Technical SEO." />
+</picture>
 
 <br/>
 
@@ -136,8 +139,6 @@ Have a web app, Flutter app or SEO project in mind?
 
 📫 <a href="mailto:zaryaab05@gmail.com"><b>Contact Me: zaryaab05@gmail.com</b></a>
 
-**Stay focused. Build with purpose.** ⭐
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B22222,50:5A1010,100:0D0D0D&height=120&section=footer" alt="" />
+<img width="100%" src="./footer.svg" alt="Stay focused. Build with purpose." />
 
 </div>
