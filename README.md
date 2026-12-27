@@ -1,129 +1,135 @@
-<!--
-  Profile README for: https://github.com/zaryaab74
-  GitHub profile repositories must have the same name as your username.
-  Replace the featured-project descriptions with concise, accurate summaries.
--->
+<!-- Profile README for github.com/zaryaab74 -->
 
 <div align="center">
 
-# Hi, I'm Zaryab Hussain 👋
+# ZARYAB HUSSAIN
 
-### SEO Specialist & Full-Stack Developer
+### SEO SPECIALIST  |  FULL-STACK DEVELOPER
 
-Building useful web tools, mobile applications, and search-focused websites.
+**Building digital products with precision, performance and purpose.**
 
-[GitHub](https://github.com/zaryaab74) · [Email](mailto:zaryaab05@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-zaryaab74-111111?style=for-the-badge&logo=github&logoColor=E7C27D)](https://github.com/zaryaab74)
+[![Email](https://img.shields.io/badge/Email-Contact-8B1E1E?style=for-the-badge&logo=gmail&logoColor=F3D9A4)](mailto:zaryaab05@gmail.com)
 
-![Profile views](https://komarev.com/ghpvc/?username=zaryaab74&style=flat-square&color=2563eb&label=PROFILE+VIEWS)
-
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fzaryaab74&query=%24.public_repos&label=Public%20Repos&logo=github&color=2563eb)](https://github.com/zaryaab74?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=zaryaab74&style=flat-square&color=8B1E1E&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ABOUT ME
 
-- 🔭 Working on **SEO-driven websites, web tools, and downloader projects**.
-- 🧩 Interested in **Flutter, PHP/Laravel, MEAN stack, and full-stack development**.
-- 🌱 Currently learning and exploring **Rust, TypeScript, and Core Web Vitals**.
-- ⚙️ Interested in building **fast, accessible, and maintainable applications**.
-- 🤝 Open to collaborating on **web applications, Flutter apps, and useful developer tools**.
-- 💬 Ask me about **Technical SEO, website performance, Flutter, PHP, and web development**.
-- 📫 Reach me at **[zaryaab05@gmail.com](mailto:zaryaab05@gmail.com)**.
+- 🔭 Working on **SEO-driven websites, web tools and downloader projects**.
+- 💻 Focused on **Flutter, PHP/Laravel, MEAN stack and full-stack development**.
+- 🌱 Currently exploring **Rust, TypeScript and Core Web Vitals**.
+- ⚙️ Interested in building **fast, reliable and maintainable applications**.
+- 🤝 Open to collaborating on **web applications, Flutter apps and developer tools**.
+- 💬 Ask me about **Technical SEO, website performance, Flutter, PHP and web development**.
+- 📫 **[zaryaab05@gmail.com](mailto:zaryaab05@gmail.com)**
 
 ---
 
-## 🛠️ Languages, Frameworks & Tools
+## ⚒️ LANGUAGES, FRAMEWORKS & TOOLS
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,dart,flutter,rust,angular,react,nodejs,express,mongodb,mysql,postgres,redis,firebase,docker,aws,git,linux,tailwind,figma&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,dart,flutter,rust,angular,react,nodejs,express,mongodb,mysql,postgres,redis,firebase,docker,aws,git,linux,tailwind,figma&perline=8&theme=dark)](https://skillicons.dev)
 
 </div>
 
-## 🔎 SEO & Website Performance
+---
 
-`Technical SEO` · `On-Page SEO` · `Local SEO` · `Keyword Research` · `Google Search Console` · `GA4` · `Core Web Vitals` · `PageSpeed Optimization`
+## 🔎 SEO & WEBSITE PERFORMANCE
 
----\n\n---\n
-## 📊 GitHub Analytics
+<div align="center">
+
+![Technical SEO](https://img.shields.io/badge/Technical_SEO-8B1E1E?style=flat-square)
+![On-Page SEO](https://img.shields.io/badge/On--Page_SEO-8B1E1E?style=flat-square)
+![Local SEO](https://img.shields.io/badge/Local_SEO-8B1E1E?style=flat-square)
+![Keyword Research](https://img.shields.io/badge/Keyword_Research-8B1E1E?style=flat-square)
+![Search Console](https://img.shields.io/badge/Google_Search_Console-5A1010?style=flat-square)
+![GA4](https://img.shields.io/badge/GA4-5A1010?style=flat-square)
+![Core Web Vitals](https://img.shields.io/badge/Core_Web_Vitals-5A1010?style=flat-square)
+![PageSpeed](https://img.shields.io/badge/PageSpeed_Optimization-5A1010?style=flat-square)
+
+</div>
+
+---
+
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
 <a href="https://github.com/zaryaab74">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=zaryaab74&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="Zaryab's GitHub statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=zaryaab74&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=0D0D0D&title_color=E7C27D&text_color=E8E1D5&icon_color=B22222&border_color=5A1010" alt="Zaryab's GitHub statistics" />
 </a>
 <a href="https://github.com/zaryaab74">
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zaryaab74&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zaryaab74&layout=compact&langs_count=8&bg_color=0D0D0D&title_color=E7C27D&text_color=E8E1D5&border_color=5A1010" alt="Most used programming languages" />
 </a>
 
-<br/>
+<br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=zaryaab74&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="75%" src="https://streak-stats.demolab.com/?user=zaryaab74&background=0D0D0D&ring=B22222&fire=E7C27D&currStreakLabel=E7C27D&sideLabels=E8E1D5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A99B8A&stroke=5A1010&border=5A1010" alt="GitHub contribution streak" />
 
-<br/>
+<br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=zaryaab74&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=zaryaab74&bg_color=0D0D0D&color=E7C27D&line=B22222&point=F3D9A4&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
-<br/>
+<br/><br/>
 
-<img width="95%" src="https://ghchart.rshah.org/2563eb/zaryaab74" alt="GitHub contribution calendar" />
+<img width="95%" src="https://ghchart.rshah.org/B22222/zaryaab74" alt="GitHub contribution calendar" />
 
 </div>
 
-> **Note:** These cards are generated by external services and may occasionally be unavailable or delayed. GitHub's contribution calendar is the source of truth for your contributions. Private contribution details depend on your GitHub profile visibility settings.
-
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 GITHUB ACHIEVEMENTS
 
 <div align="center">
 
-[![GitHub Trophies](https://gitshine.com/trophy?username=zaryaab74&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=zaryaab74&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
-> Keep this section focused: pin your strongest repositories on GitHub and replace the descriptions below with what each project actually does.
+## 🚀 FEATURED PROJECTS
 
 <table>
   <tr>
     <td width="50%">
-      <h3>🔹 Downloader</h3>
+      <h3>Downloader</h3>
       <p>A web project from my public repositories.</p>
       <a href="https://github.com/zaryaab74/Downloader">View repository →</a>
     </td>
     <td width="50%">
-      <h3>🔹 VAT vs. Sales Taxes</h3>
+      <h3>VAT vs. Sales Taxes</h3>
       <p>A web project related to VAT and sales-tax information.</p>
       <a href="https://github.com/zaryaab74/vat-vs-sale-taxes">View repository →</a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>🔹 VAT Mistakes Guide</h3>
+      <h3>VAT Mistakes Guide</h3>
       <p>A web project focused on common VAT mistakes.</p>
       <a href="https://github.com/zaryaab74/Vat-Mistakes-Guide">View repository →</a>
     </td>
     <td width="50%">
-      <h3>🔹 More projects</h3>
-      <p>Explore my public repositories for more experiments and work.</p>
-      <a href="https://github.com/zaryaab74?tab=repositories">Browse all repositories →</a>
+      <h3>More Projects</h3>
+      <p>Explore my public repositories and experiments.</p>
+      <a href="https://github.com/zaryaab74?tab=repositories">Browse repositories →</a>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🌐 Find Me Online
+## 🌐 FIND ME ONLINE
 
 <div align="center">
 
-[GitHub](https://github.com/zaryaab74) · [Email](mailto:zaryaab05@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-zaryaab74-111111?style=flat-square&logo=github&logoColor=E7C27D)](https://github.com/zaryaab74)
+[![Email](https://img.shields.io/badge/Email-zaryaab05%40gmail.com-8B1E1E?style=flat-square&logo=gmail&logoColor=F3D9A4)](mailto:zaryaab05@gmail.com)
 
 </div>
 
@@ -131,7 +137,8 @@ Building useful web tools, mobile applications, and search-focused websites.
 
 <div align="center">
 
-**Thanks for visiting my profile!** ⭐
+### THANK YOU FOR VISITING
+
+**Stay focused. Build with purpose.** ⭐
 
 </div>
-
