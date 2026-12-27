@@ -1,31 +1,141 @@
-<h1 align="center">Hi 👋, I'm Zaryab Hussain</h1>
-<h3 align="center">SEO Expert (5 yrs) | Flutter, PHP & MEAN Developer | TypeScript & Rust</h3>
+<!--
+  Profile README for: https://github.com/zaryaab74
+  GitHub profile repositories must have the same name as your username.
+  Replace the featured-project descriptions with concise, accurate summaries.
+-->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zaryaab74&label=Profile%20views&color=0e75b6&style=flat" alt="zaryaab74" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=zaryaab74" alt="zaryaab74" /></a> </p>
+# Hi, I'm Zaryab Hussain 👋
 
-- I'm currently working on **Blog SEO, Speed & Downloader Tools**
+### SEO Specialist & Full-Stack Developer
 
-- 🌱 I’m currently learning **Rust Systems, TypeScript & Core Web Vitals**
+Building useful web tools, mobile applications, and search-focused websites.
 
-- 👯 I’m looking to collaborate on **MEAN, Flutter & Calculator Apps**
+[![Website](https://img.shields.io/badge/Portfolio-zaryaab.dev-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zaryaab.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-zaryaab74-181717?style=for-the-badge&logo=github)](https://github.com/zaryaab74)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-d14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaryaab05@gmail.com)
 
-- 🤝 I’m looking for help with **Rust CLI & Browser Extensions**
+![Profile views](https://komarev.com/ghpvc/?username=zaryaab74&style=flat-square&color=2563eb&label=PROFILE+VIEWS)
 
-- 💬 Ask me about **Blog SEO, Technical SEO, Flutter, MEAN, TypeScript, Rust, Extensions**
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fzaryaab74&query=%24.public_repos&label=Public%20Repos&logo=github&color=2563eb)](https://github.com/zaryaab74?tab=repositories)
 
-- 📫 How to reach me **zaryaab05@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## 👨‍💻 About Me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=zaryaab74&show_icons=true&locale=en&layout=compact" alt="zaryaab74" /></p>
+- 🔭 Working on **SEO-driven websites, web tools, and downloader projects**.
+- 🧩 Interested in **Flutter, PHP/Laravel, MEAN stack, and full-stack development**.
+- 🌱 Currently learning and exploring **Rust, TypeScript, and Core Web Vitals**.
+- ⚙️ Interested in building **fast, accessible, and maintainable applications**.
+- 🤝 Open to collaborating on **web applications, Flutter apps, and useful developer tools**.
+- 💬 Ask me about **Technical SEO, website performance, Flutter, PHP, and web development**.
+- 📫 Reach me at **[zaryaab05@gmail.com](mailto:zaryaab05@gmail.com)**.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=zaryaab74&show_icons=true&locale=en" alt="zaryaab74" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zaryaab74&" alt="zaryaab74" /></p>
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/zaryaab74">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=zaryaab74&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="Zaryab's GitHub statistics" />
+</a>
+<a href="https://github.com/zaryaab74">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaryaab74&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</a>
+
+<br/>
+
+<img width="75%" src="https://github-readme-streak-stats.demolab.com?user=zaryaab74&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=zaryaab74&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+
+<br/>
+
+<img width="95%" src="https://ghchart.rshah.org/2563eb/zaryaab74" alt="GitHub contribution calendar" />
+
+</div>
+
+> **Note:** These cards are generated by external services and may occasionally be unavailable or delayed. GitHub's contribution calendar is the source of truth for your contributions. Private contribution details depend on your GitHub profile visibility settings.
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=zaryaab74&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+> Keep this section focused: pin your strongest repositories on GitHub and replace the descriptions below with what each project actually does.
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🔹 Downloader</h3>
+      <p>A web project from my public repositories.</p>
+      <a href="https://github.com/zaryaab74/Downloader">View repository →</a>
+    </td>
+    <td width="50%">
+      <h3>🔹 VAT vs. Sales Taxes</h3>
+      <p>A web project related to VAT and sales-tax information.</p>
+      <a href="https://github.com/zaryaab74/vat-vs-sale-taxes">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🔹 VAT Mistakes Guide</h3>
+      <p>A web project focused on common VAT mistakes.</p>
+      <a href="https://github.com/zaryaab74/Vat-Mistakes-Guide">View repository →</a>
+    </td>
+    <td width="50%">
+      <h3>🔹 More projects</h3>
+      <p>Explore my public repositories for more experiments and work.</p>
+      <a href="https://github.com/zaryaab74?tab=repositories">Browse all repositories →</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Languages, Frameworks & Tools
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,dart,flutter,rust,angular,react,nodejs,express,mongodb,mysql,postgres,redis,firebase,docker,aws,git,linux,tailwind,figma&perline=8)](https://skillicons.dev)
+
+</div>
+
+### SEO & Website Performance
+
+`Technical SEO` · `On-Page SEO` · `Local SEO` · `Keyword Research` · `Google Search Console` · `GA4` · `Core Web Vitals` · `PageSpeed Optimization`
+
+---
+
+## 🌐 Find Me Online
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-zaryaab.dev-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://zaryaab.dev)
+[![Email](https://img.shields.io/badge/Email-zaryaab05%40gmail.com-d14836?style=flat-square&logo=gmail&logoColor=white)](mailto:zaryaab05@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-zaryaab74-181717?style=flat-square&logo=github)](https://github.com/zaryaab74)
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting my profile!** ⭐
+
+</div>
