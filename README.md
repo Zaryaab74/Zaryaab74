@@ -8,8 +8,10 @@
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-zaryaab05%40gmail.com-8B1E1E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaryaab05@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-zaryaab74-0D0D0D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zaryaab74)
+📫 <a href="mailto:zaryaab05@gmail.com"><b>zaryaab05@gmail.com</b></a> &nbsp;•&nbsp; <a href="https://github.com/zaryaab74"><b>@zaryaab74</b></a>
+
+<br/>
+
 ![Profile views](https://komarev.com/ghpvc/?username=zaryaab74&style=for-the-badge&color=5A1010&label=PROFILE+VIEWS)
 
 </div>
@@ -31,15 +33,14 @@ I combine **development** and **SEO**: I care about how a website is built, how 
 ## ⚒️ Tech Stack
 
 <div align="center">
-
-| Area | Tools |
-|:---:|:---:|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Angular, React, Tailwind" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,rust&theme=dark" alt="PHP, Laravel, Node.js, Express, Rust" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=dart,flutter,firebase&theme=dark" alt="Dart, Flutter, Firebase" /> |
-| **Database** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark" alt="MongoDB, MySQL, PostgreSQL, Redis" /> |
-| **DevOps & Design** | <img src="https://skillicons.dev/icons?i=docker,aws,git,linux,figma&theme=dark" alt="Docker, AWS, Git, Linux, Figma" /> |
-
+<table>
+<tr><th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Area&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tools&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>
+<tr><td align="center"><b>Frontend</b></td><td align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Angular, React, Tailwind" /></td></tr>
+<tr><td align="center"><b>Backend</b></td><td align="center"><img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,rust&theme=dark" alt="PHP, Laravel, Node.js, Express, Rust" /></td></tr>
+<tr><td align="center"><b>Mobile</b></td><td align="center"><img src="https://skillicons.dev/icons?i=dart,flutter,firebase&theme=dark" alt="Dart, Flutter, Firebase" /></td></tr>
+<tr><td align="center"><b>Database</b></td><td align="center"><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark" alt="MongoDB, MySQL, PostgreSQL, Redis" /></td></tr>
+<tr><td align="center"><b>DevOps & Design</b></td><td align="center"><img src="https://skillicons.dev/icons?i=docker,aws,git,linux,figma&theme=dark" alt="Docker, AWS, Git, Linux, Figma" /></td></tr>
+</table>
 </div>
 
 ---
@@ -47,57 +48,64 @@ I combine **development** and **SEO**: I care about how a website is built, how 
 ## 🔎 SEO & Website Performance
 
 <div align="center">
-
-![Technical SEO](https://img.shields.io/badge/Technical_SEO-5A1010?style=flat-square)
-![On-Page SEO](https://img.shields.io/badge/On--Page_SEO-5A1010?style=flat-square)
-![Local SEO](https://img.shields.io/badge/Local_SEO-5A1010?style=flat-square)
-![Keyword Research](https://img.shields.io/badge/Keyword_Research-5A1010?style=flat-square)
-![Search Console](https://img.shields.io/badge/Search_Console-0D0D0D?style=flat-square&logo=googlesearchconsole&logoColor=E7C27D)
-![Google Analytics 4](https://img.shields.io/badge/Google_Analytics_4-0D0D0D?style=flat-square&logo=googleanalytics&logoColor=E7C27D)
-![PageSpeed](https://img.shields.io/badge/PageSpeed_Optimization-0D0D0D?style=flat-square&logo=pagespeedinsights&logoColor=E7C27D)
-![Core Web Vitals](https://img.shields.io/badge/Core_Web_Vitals-0D0D0D?style=flat-square&logo=lighthouse&logoColor=E7C27D)
-
+<table>
+<tr><th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Area&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Focus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>
+<tr><td align="center"><b>Technical SEO</b></td><td align="center">Crawling • Indexing • Site structure</td></tr>
+<tr><td align="center"><b>On-Page SEO</b></td><td align="center">Content • Meta tags • Internal linking</td></tr>
+<tr><td align="center"><b>Off-Page SEO</b></td><td align="center">Link building • Backlinks • Outreach</td></tr>
+<tr><td align="center"><b>Local SEO</b></td><td align="center">Local search visibility</td></tr>
+<tr><td align="center"><b>Research</b></td><td align="center">Keyword research</td></tr>
+<tr><td align="center"><b>Analytics</b></td><td align="center">Google Search Console • Google Analytics 4</td></tr>
+<tr><td align="center"><b>Performance</b></td><td align="center">Core Web Vitals • PageSpeed optimization</td></tr>
+</table>
 </div>
 
 ### 🧩 SEO Chrome Extensions
 
-| Extension | What it does |
-|---|---|
-| **[SERP Location Changer](https://chromewebstore.google.com/detail/serp-location-changer/ahmibhecbidndmajicdmljppihlbkppk)** | Check localized search results, GPS location and timezone |
-| **[OBL Checker](https://chromewebstore.google.com/detail/obl-checker/hbchjjfpcmhmkmciibialkgboiodieok)** | Inspect outbound links, anchor text and follow/nofollow attributes |
-| **[Domain Age Checker](https://chromewebstore.google.com/detail/domain-age-checker/pfplmofehcmglofahghfpbjgepcjfpna)** | Check domain registration age and related details |
-| **[ImageHunter Pro](https://chromewebstore.google.com/detail/imagehunter-pro/jbckjjebchpihdhimlgkgmbkbfffpchf)** | Find, preview and extract images from webpages |
+<div align="center">
+<table>
+<tr><th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Extension&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;What it does&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>
+<tr><td align="center"><b><a href="https://chromewebstore.google.com/detail/serp-location-changer/ahmibhecbidndmajicdmljppihlbkppk">SERP Location Changer</a></b></td><td align="center">Check localized search results, GPS location and timezone</td></tr>
+<tr><td align="center"><b><a href="https://chromewebstore.google.com/detail/obl-checker/hbchjjfpcmhmkmciibialkgboiodieok">OBL Checker</a></b></td><td align="center">Inspect outbound links, anchor text and follow/nofollow attributes</td></tr>
+<tr><td align="center"><b><a href="https://chromewebstore.google.com/detail/domain-age-checker/pfplmofehcmglofahghfpbjgepcjfpna">Domain Age Checker</a></b></td><td align="center">Check domain registration age and related details</td></tr>
+<tr><td align="center"><b><a href="https://chromewebstore.google.com/detail/imagehunter-pro/jbckjjebchpihdhimlgkgmbkbfffpchf">ImageHunter Pro</a></b></td><td align="center">Find, preview and extract images from webpages</td></tr>
+</table>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
+<div align="center">
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3>⬇️ Downloader</h3>
       <p>A web project from my public repositories.</p>
       <a href="https://github.com/zaryaab74/Downloader"><b>View repository →</b></a>
+    <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3>🧾 VAT vs. Sales Taxes</h3>
       <p>A web project related to VAT and sales-tax information.</p>
       <a href="https://github.com/zaryaab74/vat-vs-sale-taxes"><b>View repository →</b></a>
+    <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3>📘 VAT Mistakes Guide</h3>
       <p>A web project focused on common VAT mistakes.</p>
       <a href="https://github.com/zaryaab74/Vat-Mistakes-Guide"><b>View repository →</b></a>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3>📂 More Projects</h3>
       <p>Explore my public repositories and experiments.</p>
       <a href="https://github.com/zaryaab74?tab=repositories"><b>Browse repositories →</b></a>
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
@@ -126,7 +134,7 @@ I combine **development** and **SEO**: I care about how a website is built, how 
 
 Have a web app, Flutter app or SEO project in mind?
 
-[![Contact Me](https://img.shields.io/badge/Contact_Me-B22222?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaryaab05@gmail.com)
+📫 <a href="mailto:zaryaab05@gmail.com"><b>Contact Me: zaryaab05@gmail.com</b></a>
 
 **Stay focused. Build with purpose.** ⭐
 
