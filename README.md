@@ -8,8 +8,7 @@
 
 **Building digital products with precision, performance and purpose.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-zaryaab74-111111?style=for-the-badge&logo=github&logoColor=E7C27D)](https://github.com/zaryaab74)
-[![Email](https://img.shields.io/badge/Email-Contact-8B1E1E?style=for-the-badge&logo=gmail&logoColor=F3D9A4)](mailto:zaryaab05@gmail.com)
+[GitHub: @zaryaab74](https://github.com/zaryaab74) · [Email: zaryaab05@gmail.com](mailto:zaryaab05@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=zaryaab74&style=flat-square&color=8B1E1E&label=PROFILE+VIEWS)
 
@@ -41,18 +40,15 @@
 
 ## 🔎 SEO & WEBSITE PERFORMANCE
 
-<div align="center">
+**Technical SEO** · **On-Page SEO** · **Local SEO** · **Keyword Research**  
+**Google Search Console** · **Google Analytics 4** · **Core Web Vitals** · **PageSpeed Optimization**
 
-![Technical SEO](https://img.shields.io/badge/Technical_SEO-8B1E1E?style=flat-square)
-![On-Page SEO](https://img.shields.io/badge/On--Page_SEO-8B1E1E?style=flat-square)
-![Local SEO](https://img.shields.io/badge/Local_SEO-8B1E1E?style=flat-square)
-![Keyword Research](https://img.shields.io/badge/Keyword_Research-8B1E1E?style=flat-square)
-![Search Console](https://img.shields.io/badge/Google_Search_Console-5A1010?style=flat-square)
-![GA4](https://img.shields.io/badge/GA4-5A1010?style=flat-square)
-![Core Web Vitals](https://img.shields.io/badge/Core_Web_Vitals-5A1010?style=flat-square)
-![PageSpeed](https://img.shields.io/badge/PageSpeed_Optimization-5A1010?style=flat-square)
+### SEO Chrome Extensions
 
-</div>
+- [SERP Location Changer](https://chromewebstore.google.com/detail/serp-location-changer/ahmibhecbidndmajicdmljppihlbkppk) — check localized search results, GPS location and timezone.
+- [OBL Checker](https://chromewebstore.google.com/detail/obl-checker/hbchjjfpcmhmkmciibialkgboiodieok) — inspect outbound links, anchor text and follow/nofollow attributes.
+- [Domain Age Checker](https://chromewebstore.google.com/detail/domain-age-checker/pfplmofehcmglofahghfpbjgepcjfpna) — check domain registration age and related details.
+- [ImageHunter Pro](https://chromewebstore.google.com/detail/imagehunter-pro/jbckjjebchpihdhimlgkgmbkbfffpchf) — find, preview and extract images from webpages.
 
 ---
 
@@ -128,8 +124,7 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-zaryaab74-111111?style=flat-square&logo=github&logoColor=E7C27D)](https://github.com/zaryaab74)
-[![Email](https://img.shields.io/badge/Email-zaryaab05%40gmail.com-8B1E1E?style=flat-square&logo=gmail&logoColor=F3D9A4)](mailto:zaryaab05@gmail.com)
+[GitHub](https://github.com/zaryaab74) · [Email](mailto:zaryaab05@gmail.com)
 
 </div>
 
