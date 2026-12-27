@@ -12,9 +12,7 @@
 
 Building useful web tools, mobile applications, and search-focused websites.
 
-[![Website](https://img.shields.io/badge/Portfolio-zaryaab.dev-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zaryaab.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-zaryaab74-181717?style=for-the-badge&logo=github)](https://github.com/zaryaab74)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-d14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaryaab05@gmail.com)
+[GitHub](https://github.com/zaryaab74) · [Email](mailto:zaryaab05@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=zaryaab74&style=flat-square&color=2563eb&label=PROFILE+VIEWS)
 
@@ -36,20 +34,33 @@ Building useful web tools, mobile applications, and search-focused websites.
 
 ---
 
+## 🛠️ Languages, Frameworks & Tools
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,dart,flutter,rust,angular,react,nodejs,express,mongodb,mysql,postgres,redis,firebase,docker,aws,git,linux,tailwind,figma&perline=8)](https://skillicons.dev)
+
+</div>
+
+## 🔎 SEO & Website Performance
+
+`Technical SEO` · `On-Page SEO` · `Local SEO` · `Keyword Research` · `Google Search Console` · `GA4` · `Core Web Vitals` · `PageSpeed Optimization`
+
+---\n\n---\n
 ## 📊 GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/zaryaab74">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=zaryaab74&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="Zaryab's GitHub statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=zaryaab74&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="Zaryab's GitHub statistics" />
 </a>
 <a href="https://github.com/zaryaab74">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaryaab74&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zaryaab74&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 </a>
 
 <br/>
 
-<img width="75%" src="https://github-readme-streak-stats.demolab.com?user=zaryaab74&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="75%" src="https://streak-stats.demolab.com/?user=zaryaab74&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 <br/>
 
@@ -69,7 +80,7 @@ Building useful web tools, mobile applications, and search-focused websites.
 
 <div align="center">
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=zaryaab74&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Trophies](https://gitshine.com/trophy?username=zaryaab74&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -108,27 +119,11 @@ Building useful web tools, mobile applications, and search-focused websites.
 
 ---
 
-## 🛠️ Languages, Frameworks & Tools
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,dart,flutter,rust,angular,react,nodejs,express,mongodb,mysql,postgres,redis,firebase,docker,aws,git,linux,tailwind,figma&perline=8)](https://skillicons.dev)
-
-</div>
-
-### SEO & Website Performance
-
-`Technical SEO` · `On-Page SEO` · `Local SEO` · `Keyword Research` · `Google Search Console` · `GA4` · `Core Web Vitals` · `PageSpeed Optimization`
-
----
-
 ## 🌐 Find Me Online
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-zaryaab.dev-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://zaryaab.dev)
-[![Email](https://img.shields.io/badge/Email-zaryaab05%40gmail.com-d14836?style=flat-square&logo=gmail&logoColor=white)](mailto:zaryaab05@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-zaryaab74-181717?style=flat-square&logo=github)](https://github.com/zaryaab74)
+[GitHub](https://github.com/zaryaab74) · [Email](mailto:zaryaab05@gmail.com)
 
 </div>
 
